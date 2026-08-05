@@ -49,23 +49,10 @@ The project utilizes `scikit-learn` to build a robust preprocessing pipeline, en
 Three classification models were trained and evaluated on the processed data. The models were assessed using the Weighted F1-Score metric to account for class imbalances in the length-of-stay categories.
 
 | Model | Weighted F1-Score | Status |
-| --- | --- | --- |
-| **Logistic Regression** | 0.3610
-
- | Baseline Model
-
- |
-| **XGBoost Classifier** | 0.3923
-
- | Evaluated
-
- |
-| **LightGBM Classifier** | 0.3934
-
- | Best Performing Model
-
- |
-
+| :--- | :--- | :--- |
+| **Logistic Regression** | 0.3610 | Baseline Model |
+| **XGBoost Classifier** | 0.3923 | Evaluated |
+| **LightGBM Classifier** | 0.3934 | Best Performing Model |
 ---
 
 ## Model Interpretability
